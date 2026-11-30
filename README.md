@@ -1,6 +1,6 @@
 # evchargelog-site
 
-Public pages for the EV Charge Log iPhone app, served by GitHub Pages from `main`
+Public pages for the EV Ledger iPhone app (App Store name "EV Ledger: Charging & Cost"; it was called EV Charge Log during development), served by GitHub Pages from `main`
 (the account custom domain sites.anshuprateek.com; anshprat.github.io/evchargelog-site/ redirects there):
 
 - https://sites.anshuprateek.com/evchargelog-site/ — home
